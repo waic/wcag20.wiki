@@ -9,6 +9,3 @@
 * 専門用語は、JIS X 8341-3:2016にあれば、これを最優先とする。
  * 足りなければ、相談して決める（？）
 * UnderstandingもTechniquesもRFC 2119を参照していないが、キーワードについては、附属書H 規定を表す言葉の表現形式による（？）
-* 参考
- - RFC 2119  RFC において要請の程度を示すために用いるキーワード https://www.ipa.go.jp/security/rfc/RFC2119JA.html
- - JIS規格の抜粋とRFCとの比較 http://momdo.hatenablog.jp/entry/20160619/1466314471
