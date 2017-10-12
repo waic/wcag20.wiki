@@ -1,7 +1,7 @@
 # XML/XSLTのありか
 ## Gitリポジトリのありか
--- WAICのリポジトリ: https://github.com/waic/wcag20
--- W3Cのリポジトリ: https://github.com/w3c/wcag/
+- WAICのリポジトリ: https://github.com/waic/wcag20
+- W3Cのリポジトリ: https://github.com/w3c/wcag/
 
 WAIC側では wg4_translation というブランチで作業しています。
 
