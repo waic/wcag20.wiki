@@ -20,8 +20,6 @@
 
 
 # 用語について
-用語、用字、上記以外の細かいルールについては Backlog の Wiki にまとめる。
-
-https://ba-task01.backlog.jp/wiki/WAIC_WG4/Home
+用語、用字、上記以外の細かいルールについては別途 Wiki にまとめる。
 
 不明点があればSlackの#wordsチャンネルで議論の後、Wikiに反映する。
