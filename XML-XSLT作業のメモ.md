@@ -50,13 +50,11 @@ https://github.com/waic/wcag20/commit/26bec84a11858d89e13cd3b07f7f0e43549b28c3 �
 
 ##見出しの自動生成
 達成方法の一覧部分の見出しは勝手に生成されている。以下のように書かれていても head要素の中身のテキストは反映されない。
-{code}
-<div4 role="tech-optional">
-<head>達成基準 1.2.2 でさらに対応が望まれる達成方法（参考）</head>
-</div4>
-{/code}
-単に <head/>と書いてある箇所もある。<head/>で統一でいいかも。XMLの読みやすさのために入れているならコメントにすれば良いのではないか……。
-
+`
+    <div4 role="tech-optional">
+    <head>達成基準 1.2.2 でさらに対応が望まれる達成方法（参考）</head>
+    </div4>
+`
 
 ## antタスクの出力先
 build.xmlが/WG4/git/waic/wcag20/wcag20/build.xmlにある場合、
