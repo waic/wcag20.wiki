@@ -61,7 +61,7 @@ build.xmlが/WG4/git/waic/wcag20/wcag20/build.xmlにある場合、
 - ant understanding → /WG4/w3ccvs/WWW/TR/2012/NOTE-UNDERSTANDING-WCAG20-20160317/
 - ant gh-pages → /WG4/git/Gemerated/Understanding/
 
-##gh-pagesの出力先
+## gh-pagesの出力先
 ant gh-pages を実行したときにsliceがうまく出力されていない問題があったが、これは slices-understanding-common.xsl の <xsl:result-document href="……"> の指定の仕方が出力先ディレクトリ切り替えの指定に対応していなかったことが原因だった模様。
 本家の最新版に合わせて該当のhref属性を
 {code}
