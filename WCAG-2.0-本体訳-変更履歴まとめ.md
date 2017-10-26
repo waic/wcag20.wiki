@@ -41,12 +41,12 @@ https://github.com/waic/wcag20/commit/87fca4f51a3541b7f8b7e0144749ec5bb02f1a50
 https://github.com/waic/wcag20/commit/f16df66b998f61478311bcaf94ebdb043d6d106a
 
 ## 用語集「メカニズム」注記 2
-メカニズムは、宣言する適合レベルのすべての達成基準を満たさなければならない。
-→メカニズムは、宣言する適合レベルのすべての達成基準を満たす必要がある。
+メカニズムは、宣言する適合レベルのすべての達成基準を満たさなければならない。<br>
+→メカニズムは、宣言する適合レベルのすべての達成基準を満たす必要がある。<br>
 https://github.com/waic/wcag20/commit/15aa218f2b85c196cbebcd3926c5858ce2be0679
 
 ## 用語集「プログラムによる解釈」
-（半角スペースの削除）
+（半角スペースの削除）<br>
 https://github.com/waic/wcag20/commit/bd69ceffca504fd63819c2c6c9f23b4ef513391c
 
 ## 適合要件 1 適語レベル の注記1 
