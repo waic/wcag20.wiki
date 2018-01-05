@@ -1,1 +1,1 @@
-test
+WCAG 2.0、Understanding WCAG 2.0 および Techniques for WCAG 2.0 の日本語版作成に関する Wiki です。右側のサイドバーにメニューがあります。
