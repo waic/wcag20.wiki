@@ -1,3 +1,7 @@
+このページは[FlashおよびSilverlightに訳注を付与する \#154](https://github.com/waic/wcag20/issues/154)ですでに解決している。
+
+***
+
 Flash Playerが2020年末にサポートを終了することが発表されました。
 
 - http://forest.watch.impress.co.jp/docs/news/1072487.html
