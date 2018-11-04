@@ -6,6 +6,8 @@ http://waic.jp/docs/WCAG-TECHS/G21.html#G21-tests
 TestsのExpected Resultsが#2 is falseとなっているが、#2は"2.Check to see that keyboard focus is not trapped in any of the content."であり、not trappedがfalseであることをチェックすることになってしまっている。
 実は[最初期のG21](http://www.w3.org/TR/2008/NOTE-WCAG20-TECHS-20081211/G21.html)ではProcedureが2項目しかなかったのだが、いまは3項目ある。項目を追加した際に Expected Results を直し忘れたのではないかと思われる。
 
+訳注対応済み。
+
 # G65
 https://www.w3.org/TR/WCAG20-TECHS/G65.html#G65-resources
 
@@ -16,6 +18,8 @@ https://developers.google.com/search/docs/data-types/breadcrumbs
 
 Markup: Breadcrumbs - Bing Webmaster Tools
 https://www.bing.com/webmaster/help/markup-breadcrumbs-72419f3f
+
+訳注を<a href="https://github.com/waic/wcag20/pull/280">パンくずリストへの訳注の追加 #280</a>にて作成済み
 
 # G152
 https://www.w3.org/TR/WCAG20-TECHS/G152.html
