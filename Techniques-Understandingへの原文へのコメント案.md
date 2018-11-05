@@ -53,6 +53,8 @@ For inline content we recommend that, wherever possible, you use markup in HTML 
 提案としては、H34とH56の適用範囲を再整理した方がよいのではないか。具体的には、H34に記述されるようなUnicode制御文字の使用する箇所を、`title`要素と属性値にのみに絞り、
 H56に記述されるような`dir`属性による制御を基本とするように改めてはどうか。
 
+訳注を<a href="https://github.com/waic/wcag20/pull/281">双方向テキストに関する訳注の追加 #281</a>にて作成済み
+
 # H35
 http://waic.jp/docs/WCAG-TECHS/H35.html
 
@@ -62,6 +64,7 @@ http://waic.jp/docs/WCAG-TECHS/H35.html
 なおWHATWGでは、仕様から完全に削除してはどうかという議論がある。
 https://github.com/whatwg/html/issues/454
 
+訳注を<a href="https://github.com/waic/wcag20/pull/275">Java・Flashプラグインの訳注の追加 #275</a>にて作成済み
 
 # H42
 http://waic.jp/docs/WCAG-TECHS/H42.html#H42-ex2
