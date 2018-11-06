@@ -39,6 +39,8 @@ http://waic.jp/docs/WCAG-TECHS/H33.html
 
 [HTML5.1仕様](https://www.w3.org/TR/html51/dom.html#the-title-attribute)にあるように、モバイルデバイス（タッチスクリーン）のことを考慮すべきである。少なくとも、注にそのことを記載するべき。
 
+訳注を<a href="https://github.com/waic/wcag20/pull/282">title属性への訳注の追加 #282</a>にて作成済み
+
 # H34/H56
 http://waic.jp/docs/WCAG-TECHS/H34.html
 http://waic.jp/docs/WCAG-TECHS/H56.html
