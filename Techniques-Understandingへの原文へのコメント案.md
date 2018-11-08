@@ -78,6 +78,8 @@ http://waic.jp/docs/WCAG-TECHS/H49.html#H49-ex1
 
 HTML5では`strong`は強調ではない。
 
+訳注を<a href="https://github.com/waic/wcag20/pull/284">strong要素への訳注の追加 #284</a>にて作成済み
+
 # H49 事例3
 http://waic.jp/docs/WCAG-TECHS/H49.html#H49-ex3
 
