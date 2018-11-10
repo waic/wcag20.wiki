@@ -152,6 +152,8 @@ MDNに記載されているように、[innerHTML](https://developer.mozilla.org
 
 ともあるが、[outerHTML](https://developer.mozilla.org/ja/docs/Web/API/Element/outerHTML)、[innerText](https://developer.mozilla.org/ja/docs/Web/API/Node/innerText)は標準になっている。標準でないなら使用すべきではないというのならば、その前提は元文書執筆当時とは異なっている。
 
+訳注を<a href="https://github.com/waic/wcag20/pull/285">DOMの訳注の追加 #285</a>にて追加。
+
 # SCR24
 http://waic.jp/docs/WCAG-TECHS/SCR24.html
 
