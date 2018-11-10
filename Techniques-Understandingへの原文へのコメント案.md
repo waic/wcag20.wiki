@@ -93,6 +93,8 @@ http://waic.jp/docs/WCAG-TECHS/H49.html#H49-ex3
 
 というような記述があるが、周知の通りIE6はもうサポートが終了しているため、IE9以降で確認した方がよいだろう（IE11は引用符が出現するのを確認済み）。この記述についても見直しの余地がある。
 
+訳注を<a href="https://github.com/waic/wcag20/pull/283">q要素への訳注の追加 #283</a>にて作成済み
+
 # H59
 http://waic.jp/docs/WCAG-TECHS/H59.html
 
