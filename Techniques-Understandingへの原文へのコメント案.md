@@ -196,6 +196,8 @@ http://waic.jp/docs/WCAG-TECHS/F33.html#F33-examples
 
 [Microsoft Internet Explorer Developer Toolbar](http://www.microsoft.com/en-us/download/details.aspx?id=18359)はNot Found、Firebugは開発中止。F12ツールへの誘導をすべき。
 
+<a href="https://github.com/waic/wcag20/pull/286">開発ツールの訳注の追記 #286</a>で訳注を作成済み
+
 # ARIA4/F63
 - http://waic.jp/docs/WCAG-TECHS/ARIA4.html#ARIA4-resources
 - http://waic.jp/docs/WCAG-TECHS/F63.html#F63-resources
