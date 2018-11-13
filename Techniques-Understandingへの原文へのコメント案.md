@@ -100,11 +100,12 @@ http://waic.jp/docs/WCAG-TECHS/H59.html
 
 少なくとも、[HTML5.1仕様](https://www.w3.org/TR/html51/links.html#sec-other-link-types)からリンクのある、[microformats.org]( http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions)へのリンクを参考リソースに追加したいと考えている（すべてのリンクタイプはここに登録されていることは知らせてよいだろう）。H59には現在以下の5つが挙げられているが、
 
--Start：複数のドキュメントの中の最初のドキュメントへのリンク
--Next：一連のドキュメントにおける次のドキュメントへのリンク
--Prev：一連のドキュメントにおける前のドキュメントへのリンク
--Contents：目次の役割を果たすドキュメントへのリンク
--Index：現在のドキュメントに対して索引を提供するドキュメントへのリンク
+- Start：複数のドキュメントの中の最初のドキュメントへのリンク
+- Next：一連のドキュメントにおける次のドキュメントへのリンク
+- Prev：一連のドキュメントにおける前のドキュメントへのリンク
+- Contents：目次の役割を果たすドキュメントへのリンク
+- Index：現在のドキュメントに対して索引を提供するドキュメントへのリンク
+
 これら以外にも有用なものがあれば、H59の例示に加えてもよいのではないだろうか（あるいは減らしてもよいかもしれない）。
 
 # H70
@@ -203,6 +204,8 @@ http://waic.jp/docs/WCAG-TECHS/F33.html#F33-examples
 - http://waic.jp/docs/WCAG-TECHS/F63.html#F63-resources
 
 ResourcesのWAI-ARIA 1.1 Authoring PracticesはWAI-ARIA Authoring Practices 1.1の誤り…という福田さんのスプレッドシートでの指摘。
+
+<a href="https://github.com/waic/wcag20/pull/288">WAI-ARIA Authoring Practicesの訳注の追加 #288</a>
 
 # Understanding SC 1.4.2
 https://www.w3.org/TR/2016/NOTE-UNDERSTANDING-WCAG20-20161007/visual-audio-contrast-dis-audio.html
