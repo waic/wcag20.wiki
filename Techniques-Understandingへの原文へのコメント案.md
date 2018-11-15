@@ -1,4 +1,4 @@
-Backlogにあったものからのコピー。
+Backlogにあったものからのコピー（一部は新規追加）。
 
 # G21
 http://waic.jp/docs/WCAG-TECHS/G21.html#G21-tests
@@ -190,6 +190,11 @@ Applicabilityに
 となっている。
 
 (ARIA21のほうに「(WAI-ARIA)」がないのも変ではある)
+
+# SVR2/SVR3
+Expected Resultsの番号が変。3.a、3.bとあるべきところが、3.1、3.2とされている（翻訳ではサイレントに修正している）
+- https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/SVR2.html#SVR2-tests
+- https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/SVR3.html#SVR3-tests
 
 # F32
 諸背景
