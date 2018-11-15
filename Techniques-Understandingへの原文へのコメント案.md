@@ -113,6 +113,13 @@ http://waic.jp/docs/WCAG-TECHS/H70.html
 
 H70 "Using frame elements to group blocks of repeated material" は削除したほうが良いのではという意見が以前WG2で出ていたことをここに記しておきます。iframeでブロックスキップさせるというのがアクセシブルなのかどうかそもそも疑問ですし、このH70があるおかげでH64 "Using the title attribute of the frame and iframe elements" が2.4.1にぶらさがってしまっていて大いなる混乱を招いています。
 
+# H80/SCR14
+コード例が壊れている
+- https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/H80.html#H80-ex3
+- https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/SCR14.html#SCR14-examples
+
+H80は`"`が対応しておらず、SCR14は`&gt;`が存在する。
+
 # H83
 http://waic.jp/docs/WCAG-TECHS/H83.html
 
@@ -128,6 +135,14 @@ http://waic.jp/docs/WCAG-TECHS/H88.html
 >この文書を記述した時点では、HTML 及び XHTML の妥当なバージョンは、HTML 4.01 及び XHTML 1.0 である。
 
 とあるが、もちろん最新の安定した（W3Cの）HTML仕様はHTML 5.1である。HTML5とそれ以前がObsolete Recommendationになれば、文言の変更を迫ることができるかもしれない。
+
+# H91/F83
+原文の見出しが存在しない
+
+- https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/H91.html#H91-ex3
+- https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/H91.html#H91-ex6
+- https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/H91.html#H91-ex8
+- https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/F83.html#F83-examples
 
 # C17
 http://waic.jp/docs/WCAG-TECHS/C17.html#C17-ex2
