@@ -244,6 +244,8 @@ https://www.w3.org/TR/2016/NOTE-UNDERSTANDING-WCAG20-20161007/visual-audio-contr
 
 IE6はとっくにサポートが切れているので、説明としてもはや不適切。
 
+<a href="https://github.com/waic/wcag20/pull/296">Internet Explorerに関する訳注の追加 #296</a>で訳注追記済み
+
 # Understanding SC 3.1.5
 
 >「Plain Language Association INternational (PLAIN)」...PLAIN の公式サイト ( http://plainlanguagenetwork.org/ ) での表記に合わせて、「INternational」は「International」と表記する。「Plain Language Association International (PLAIN)」とする。
