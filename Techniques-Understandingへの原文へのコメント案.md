@@ -127,3 +127,18 @@ Note: Having control of the volume includes being able to reduce its volume to z
 >「Plain Language Association INternational (PLAIN)」...PLAIN の公式サイト ( http://plainlanguagenetwork.org/ ) での表記に合わせて、「INternational」は「International」と表記する。「Plain Language Association International (PLAIN)」とする。
 
 WAIC_WG4-415 での土屋さんのコメント。
+
+# Anchor element
+おそらくHTMLの`a`要素のことだと思われるが、以下でanchor elementとして出現する。
+
+- C7 
+- SCR2
+- SCR32
+- SCR35
+- H30
+- H33
+- F84
+- ARIA7
+- ARIA8
+- html.xml
+- content-structure-separation-programmatic
