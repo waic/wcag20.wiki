@@ -23,6 +23,18 @@ https://www.w3.org/TR/WCAG20-TECHS/G152.html
 
 とあるが、アニメーションGIFに限定する必要はあるのか？（アニメーションは他にも形態があるわけで、狭すぎやしないか？）
 
+# G175
+https://waic.jp/docs/WCAG-TECHS/G175.html
+
+HTMLネイティブの方法`<input type=color>`に言及すべきではないだろうか。
+
+# G200/C18/SCR36
+Tests (検証)の見出しがないか、空である
+
+https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/G200.html#G200-resources
+https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/C18.html#C18-tests
+https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/SCR36.html#SCR36-tests
+
 # H42
 http://waic.jp/docs/WCAG-TECHS/H42.html#H42-ex2
 
