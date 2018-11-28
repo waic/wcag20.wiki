@@ -10,6 +10,10 @@ TestsのExpected Resultsが#2 is falseとなっているが、#2は"2.Check to s
 
 訳注対応済み。
 
+# G134
+Tests (検証)が適切かどうか、やや疑問が。
+https://www.w3.org/TR/2016/NOTE-WCAG20-TECHS-20161007/G134.html#G134-tests
+
 # G152
 https://www.w3.org/TR/WCAG20-TECHS/G152.html
 
