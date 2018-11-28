@@ -98,6 +98,11 @@ http://waic.jp/docs/WCAG-TECHS/SCR24.html
 文書型がtarget属性を認めていない場合（HTML 4.01 Strict や XHTML 1.0 Strict には存在しない）、又はコンテンツ制作者がtarget属性の使用を好まない場合には、ECMAScriptを用いて新しいウィンドウを開くことができる。
 周知のように、HTML5ではtarget属性は使用できる。HTMLネイティブの方法で（`target`属性で）実現できるなら、わざわざJavaScriptを書くべきではないと思われる。
 
+ARIA7
+原文では、Note:文字列で始まっているが、スタイルが当たっていない（ほかにもありそう。）
+https://www.w3.org/TR/WCAG20-TECHS/ARIA7.html#ARIA7-examples
+https://waic.github.io/wcag20/Techniques/ARIA7.html#ARIA7-examples
+
 # ARIA9
 https://www.w3.org/TR/WCAG20-TECHS/ARIA9.html#ARIA9-tests
 
